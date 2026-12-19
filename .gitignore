@@ -1,0 +1,48 @@
+# --- Secrets & credentials (never commit) ---
+.env
+.env.*
+!.env.example
+credentials/*
+!credentials/.gitkeep
+cookies/
+*.pkl
+*service_account*.json
+*.pem
+*.key
+
+# --- Browser drivers ---
+drivers/
+*.exe
+
+# --- Runtime output (includes Groq usage ledger) ---
+logs/
+reports/
+screenshots/
+backups/
+temp/
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# --- Internal working documents ---
+documentation/
+*.docx
+*.doc
+*.pdf
+
+# --- Editors & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
